@@ -1,0 +1,91 @@
+{
+  "title": "Sonic 1 & 2 + Sonic 3 & Knuckles (Story Mode)",
+  "emulator": "Genesis Plus GX",
+  "tools_to_evaluate": [
+    "SonLVL",
+    "Flex 2"
+  ],
+  "games": [
+    {
+      "id": "sonic1",
+      "rom": "sonic1.bin",
+      "zones": [
+        "Green Hill Zone",
+        "Marble Zone",
+        "Spring Yard Zone",
+        "Labyrinth Zone",
+        "Star Light Zone",
+        "Scrap Brain Zone",
+        "Final Zone"
+      ]
+    },
+    {
+      "id": "sonic2",
+      "rom": "sonic2.bin",
+      "zones": [
+        "Emerald Hill Zone",
+        "Chemical Plant Zone",
+        "Aquatic Ruin Zone",
+        "Casino Night Zone",
+        "Hill Top Zone",
+        "Mystic Cave Zone",
+        "Oil Ocean Zone",
+        "Metropolis Zone",
+        "Sky Chase Zone",
+        "Wing Fortress Zone",
+        "Death Egg MK.I Zone"
+      ]
+    },
+    {
+      "id": "sonic3k",
+      "rom": "sonic3k.bin",
+      "zones": [
+        "Angel Island Zone",
+        "Hydrocity Zone",
+        "Marble Garden Zone",
+        "Carnival Night Zone",
+        "Ice Cap Zone",
+        "Launch Base Zone",
+        "Mushroom Hill Zone",
+        "Flying Battery Zone",
+        "Sandopolis Zone",
+        "Lava Reef Zone",
+        "Hidden Palace Zone",
+        "Sky Sanctuary Zone",
+        "Death Egg MK.II Zone",
+        "The Doomsday Zone"
+      ]
+    }
+  ],
+  "playable_character_configurations": [
+    "Sonic & Tails",
+    "Sonic",
+    "Tails",
+    "Knuckles",
+    "Knuckles & Tails",
+    "Amy",
+    "Amy & Tails"
+  ],
+  "planned_features": [
+    "New Title Screen",
+    "New Menus",
+    "New Options",
+    "New Character Select",
+    "New Level Select",
+    "New Stages",
+    "New Players",
+    "New Items",
+    "New Enemies",
+    "New Objects",
+    "New Bosses",
+    "New Music",
+    "New SFX",
+    "New Palette",
+    "New Scripts",
+    "New Sprites GFX",
+    "New Special Stages",
+    "New Bonus Stages",
+    "New Gimmicks",
+    "New Cutscenes"
+  ]
+}
